@@ -1,0 +1,157 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "cfd6998fced9d44f9437a188a4ea2217"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/l",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/l/index.html",
+        "type": "file",
+        "md5": "b4f4515e7b11617526cf30a36af2cede"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "adf8f1fec75d66a705c1e6547d03c9da"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "69b8225f4fad4e1f9f2f10f5ec92d912"
+    },
+    {
+        "path": "hmy-lstaan-bsbg-mhtrf",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/hmy-lstaan-bsbg-mhtrf/index.html",
+        "type": "file",
+        "md5": "bafbbf8f2e29cffedc4a7ad03de7c92f"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "068342100532351975c592bad7bc4940"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "46253520125998ea06ec3f5e83407345"
+    },
+    {
+        "path": "sbg-lkwyt",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/sbg-lkwyt/index.html",
+        "type": "file",
+        "md5": "126666746ec9cdb4a3d89fa046ed1444"
+    },
+    {
+        "path": "sbg-lkwyt-2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/sbg-lkwyt-2/index.html",
+        "type": "file",
+        "md5": "cd9ffebbb227ece0d42e377f01b5b028"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "9d1a1dee99a4ca7072e7ab05eb630abc"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "8f037b548f8b549fc5f7c10141dfa712"
+    }
+]
